@@ -23,7 +23,7 @@ export const ALL_SECTIONS: SectionKey[] = [
 
 export const DEFAULT_SECTION_LAYOUT: SectionLayout = {
   mode: 'grid',
-  perRow: { desktop: 4, tablet: 3, phone: 1 },
+  perRow: { desktop: 5, tablet: 3, phone: 1 },
   size: 'standard',
   shape: 'rounded',
 };

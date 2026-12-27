@@ -134,11 +134,11 @@ body {
   display: grid; place-items: center;
   font-family: var(--nk-serif); font-style: italic; font-size: 64px; color: rgba(124, 92, 255, 0.55);
 }
-.nk-pcard .nk-body { padding: 26px 26px 30px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 7px; }
-.nk-pcard .nk-name { font-family: var(--nk-serif); font-weight: 700; font-size: 27px; line-height: 1.1; color: var(--nk-accent-300); }
-.nk-pcard .nk-sec { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--nk-accent-400); }
-.nk-pcard .nk-school { font-family: var(--nk-serif); font-style: italic; font-size: 15px; color: var(--nk-ink-72); }
-.nk-pcard .nk-bio { font-size: 13.5px; line-height: 1.8; color: var(--nk-ink-90); margin-top: 10px; }
+.nk-pcard .nk-body { padding: 16px 16px 20px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 5px; }
+.nk-pcard .nk-name { font-family: var(--nk-serif); font-weight: 700; font-size: 21px; line-height: 1.1; color: var(--nk-accent-300); }
+.nk-pcard .nk-sec { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--nk-accent-400); }
+.nk-pcard .nk-school { font-family: var(--nk-serif); font-style: italic; font-size: 13px; color: var(--nk-ink-72); }
+.nk-pcard .nk-bio { font-size: 12.5px; line-height: 1.65; color: var(--nk-ink-90); margin-top: 6px; }
 .nk-pcard .nk-bio.empty { color: rgba(43, 39, 64, 0.55); font-style: italic; }
 
 /* timeline hover photo bubble */
