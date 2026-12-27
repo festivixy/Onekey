@@ -11,12 +11,12 @@ import { useAuthStore } from '../store/authStore';
 
 // Hero catchphrase. Edit these lines to change it.
 const CATCHPHRASE_LINES = [
-  <>insert some form of</>,
+  <>We’re helping students become</>,
   <>
-    <span style={{ fontStyle: 'italic', color: 'var(--nk-royal)' }}>catchphrase</span> here
+    <span style={{ fontStyle: 'italic', color: 'var(--nk-royal)' }}>leaders</span> in their communities,
   </>,
   <>
-    idk. <span style={{ fontStyle: 'italic', color: 'var(--nk-ink-45)', fontSize: '0.36em' }}>— placeholder, to be written</span>
+    <span style={{ fontStyle: 'italic', color: 'var(--nk-royal)' }}>one key at a time</span>
   </>,
 ];
 
@@ -113,7 +113,7 @@ const Home: React.FC = () => {
           style={{
             fontFamily: 'var(--nk-serif)',
             fontWeight: 500,
-            fontSize: 'clamp(42px, 6.9vw, 100px)',
+            fontSize: 'clamp(34px, 4.6vw, 68px)',
             lineHeight: 0.99,
             letterSpacing: '-0.005em',
           }}
@@ -144,6 +144,38 @@ const Home: React.FC = () => {
             ))}
           </div>
         )}
+      </div>
+
+      {/* 2020 award */}
+      <div className="px-6 pt-10 md:px-16 md:pt-[72px]">
+        <div
+          className="nk-fade flex flex-col overflow-hidden md:flex-row md:items-stretch"
+          style={{ borderRadius: 18, border: '1px solid var(--nk-blue)', background: 'var(--nk-panel)' }}
+        >
+          <div className="w-full md:w-[46%]" style={{ flexShrink: 0 }}>
+            <SitePhoto
+              slot="home-award"
+              fallback={P('/pics/onekey_award_2020_stage.jpg')}
+              alt="OneKey and Vanstring on stage at the 2020 Youth Role Model award ceremony"
+              style={{ width: '100%', height: '100%', minHeight: 220, objectFit: 'cover' }}
+            />
+          </div>
+          <div className="flex flex-col justify-center gap-3 p-6 md:px-11 md:py-10">
+            <span style={{ fontSize: 12, letterSpacing: '0.2em', textTransform: 'uppercase', color: 'var(--nk-royal)' }}>
+              Recognized by CCTV · 2020
+            </span>
+            <h2 className="text-[32px] md:text-[48px]" style={{ fontWeight: 700, lineHeight: 1.05 }}>
+              Youth Role Model award
+            </h2>
+            <p style={{ fontSize: 15, lineHeight: 1.75, margin: 0, color: 'var(--nk-ink-90)' }}>
+              OneKey’s four co-founders were honoured in the public-welfare category by CCTV and the Greater Vancouver Parents
+              Association, the same year they started OneKey.
+            </p>
+            <Link to="/about" style={{ fontSize: 13, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--nk-royal)', marginTop: 4 }}>
+              Read the story →
+            </Link>
+          </div>
+        </div>
       </div>
 
       {/* programme contents */}
