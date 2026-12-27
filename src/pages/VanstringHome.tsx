@@ -6,7 +6,11 @@ import { NkHeroSlideshow, useNkPageMotion } from '../components/nocturne/motion'
 import { usePhotoStore } from '../store/photoStore';
 import { SitePhoto, SlotEditor, useSitePhotos } from '../components/nocturne/SitePhoto';
 import { useAuthStore } from '../store/authStore';
+import { useTeamStore } from '../store/teamStore';
+import { resolveTeamImageSrc } from '../utils/teamImageUrl';
 
+// Team-member IDs shown under the leader card, in display order (Curtis, Jessica, Johnny).
+const MANAGER_IDS = ['P4zrm2XDXQvhaaxpqgYl', 'w4230taOWXZMrz8VF80A', '9gCZacHAddHkxQBhhBfl'];
 
 
 const HISTORY = [
@@ -29,6 +33,10 @@ const VanstringHome: React.FC = () => {
   const { isAuthenticated, user, hasPermission } = useAuthStore();
   const canEdit = !!(isAuthenticated && user && hasPermission('basic_admin'));
   const heroSrc = photoMap['vanstring-hero'] ?? P('/pics/vanstring.jpg');
+  const teamMembers = useTeamStore(st => st.teamMembers);
+  const fetchTeamMembers = useTeamStore(st => st.fetchTeamMembers);
+  useEffect(() => { fetchTeamMembers(); }, [fetchTeamMembers]);
+  const managers = MANAGER_IDS.flatMap(id => teamMembers.filter(m => m.id === id));
 
   // Load the Behold widget script once, only when a feed ID is configured
   useEffect(() => {
@@ -98,6 +106,25 @@ const VanstringHome: React.FC = () => {
               <div style={{ fontSize: 12, color: 'var(--nk-ink-78)' }}>Leader · General Manager, Vanstring</div>
             </figcaption>
           </figure>
+          {managers.length > 0 && (
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+              <span style={{ fontSize: 11, letterSpacing: '0.24em', textTransform: 'uppercase', color: 'var(--nk-royal)' }}>Management</span>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12 }}>
+                {managers.map(m => {
+                  const src = resolveTeamImageSrc(m.image);
+                  return (
+                    <figure key={m.id} style={{ margin: 0, display: 'flex', flexDirection: 'column', gap: 6 }}>
+                      {src && <img src={src} alt={m.name} loading="lazy" className="nk-plate" style={{ width: '100%', aspectRatio: '1/1', objectFit: 'cover', objectPosition: '50% 20%' }} />}
+                      <figcaption>
+                        <div style={{ fontFamily: 'var(--nk-serif)', fontSize: 15, fontWeight: 700, lineHeight: 1.15 }}>{m.name}</div>
+                        {m.role && <div style={{ fontSize: 10, lineHeight: 1.4, color: 'var(--nk-ink-78)', marginTop: 2 }}>{m.role}</div>}
+                      </figcaption>
+                    </figure>
+                  );
+                })}
+              </div>
+            </div>
+          )}
         </div>
       </div>
 
