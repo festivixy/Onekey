@@ -168,7 +168,7 @@ const Home: React.FC = () => {
               Youth Role Model award
             </h2>
             <p style={{ fontSize: 15, lineHeight: 1.75, margin: 0, color: 'var(--nk-ink-90)' }}>
-              OneKey’s four co-founders were honoured in the public-welfare category by CCTV and the Greater Vancouver Parents
+              Four of OneKey’s co-founders were honoured in the public-welfare category by CCTV and the Greater Vancouver Parents
               Association, the same year they started OneKey.
             </p>
             <Link to="/about" style={{ fontSize: 13, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--nk-royal)', marginTop: 4 }}>

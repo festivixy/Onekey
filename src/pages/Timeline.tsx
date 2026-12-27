@@ -33,7 +33,7 @@ const BUILTIN_EVENTS: TimelineEvent[] = [
     dateLabel: '2020',
     category: 'recognition',
     description:
-      'The four co-founders honoured by CCTV and the Greater Vancouver Parents Association — Vanstring recognized at the same ceremony.',
+      'Four of the co-founders honoured by CCTV and the Greater Vancouver Parents Association — Vanstring recognized at the same ceremony.',
     photo: P('/pics/onekey_award_2020_stage.jpg'),
     createdAt: new Date().toISOString(),
     createdBy: 'onekey',

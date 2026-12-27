@@ -4,7 +4,7 @@ import { NkGlyphs, useNkPageMotion } from '../components/nocturne/motion';
 import { SitePhoto } from '../components/nocturne/SitePhoto';
 
 const STORY = [
-  { year: '2020', title: 'OneKey is founded', body: 'Four co-founders start bringing student musicians to senior homes.', filled: true },
+  { year: '2020', title: 'OneKey is founded', body: 'Five co-founders start bringing student musicians to senior homes.', filled: true },
   { year: '2020', title: 'National recognition', body: 'The Youth Role Model award, public-welfare category.' },
   { year: '2021', title: 'Homework help is founded', body: 'Tutoring becomes the second pillar, equal to the first.' },
   { year: '2022', title: 'Performances expand', body: 'More homes, more programs, more students on stage.' },
@@ -87,7 +87,7 @@ const About: React.FC = () => {
           and help them keep up.
         </div>
         <div style={{ fontSize: 13, lineHeight: 1.8, color: 'var(--nk-ink-78)', borderLeft: '1px solid var(--nk-line-20)', paddingLeft: 20 }}>
-          Founded 2020 by Curtis Wei, Jack Wang, Grace Xu and Eliza Sun · working out of the C&amp;K Music School studio, Richmond.
+          Founded 2020 by Curtis Wei, May Wang, Jack Wang, Grace Xu and Eliza Sun · working out of the C&amp;K Music School studio, Richmond.
         </div>
       </div>
 
@@ -152,7 +152,7 @@ const About: React.FC = () => {
               Honoured on the <span style={{ fontStyle: 'italic', color: 'var(--nk-royal)' }}>national stage.</span>
             </div>
             <p style={{ fontSize: 14, lineHeight: 1.85, margin: 0, color: 'var(--nk-ink-90)', textAlign: 'justify' }}>
-              In 2020 — the same year OneKey was founded — its four co-founders received the Youth Role Model award in the public-welfare
+              In 2020 — the same year OneKey was founded — four of its co-founders received the Youth Role Model award in the public-welfare
               category (青春榜样公益类), recognized by CCTV and the Greater Vancouver Parents Association. Vanstring was honoured at the same
               ceremony: the stage screen read "Van Key · Van String · Charlie Gao."
             </p>
@@ -169,7 +169,7 @@ const About: React.FC = () => {
           </div>
           <div className="flex flex-col gap-5 md:flex-row md:items-start">
             <figure style={{ flex: 1.1, margin: 0, background: '#f1effa', border: '1px solid var(--nk-line-17)', padding: 14, borderRadius: 14 }}>
-              <SitePhoto slot="about-award-article" alt="The four founders with award certificates" ratio="1290/1233" style={{ borderRadius: 4, border: '1px solid var(--nk-line-20)' }} />
+              <SitePhoto slot="about-award-article" alt="Four of the co-founders with award certificates" ratio="1290/1233" style={{ borderRadius: 4, border: '1px solid var(--nk-line-20)' }} />
               <figcaption style={{ fontSize: 12, marginTop: 10, color: 'var(--nk-ink-78)' }}>Award photo · to come</figcaption>
             </figure>
             <figure className="md:mt-11" style={{ flex: 1, margin: 0, background: '#f1effa', border: '1px solid var(--nk-line-17)', padding: 14, borderRadius: 14 }}>

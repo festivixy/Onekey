@@ -21,7 +21,7 @@ export const SECTION_LABELS: Record<SectionKey, string> = {
 };
 
 const SECTION_SUBTITLES: Partial<Record<SectionKey, string>> = {
-  founders: 'the four who began it, 2020',
+  founders: 'the five who began it, 2020',
   concertmasters: 'led from the first desk',
   alumni: 'the members who came before',
 };
